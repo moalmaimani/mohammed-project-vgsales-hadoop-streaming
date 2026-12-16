@@ -1,6 +1,7 @@
 # Video Game Sales - Hadoop Streaming (COMP 20045, CW3)
 
-Student: Mohammed Ibrahim Al-Maimani
+Student: Mohammed Ibrahim Al-Maimani 
+ID: 19f19358
 
 Total global sales of the Action genre, calculated with Hadoop Streaming (Python mapper and reducer) on a Cloudera QuickStart VM, with the input stored in HDFS.
 
